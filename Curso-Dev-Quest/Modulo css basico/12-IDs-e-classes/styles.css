@@ -1,0 +1,18 @@
+/* #descricao {
+  font-size: 16px;
+  color: #333;
+  background-color: orange;
+} */
+
+.descricao {
+  font-size: 16px;
+  color: #333;
+  background-color: orange;
+  width: 300px;
+}
+
+.promocao {
+  border: solid 2px red;
+  background-color: turquoise;
+  width: 300px;
+}

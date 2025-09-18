@@ -1,0 +1,16 @@
+*, *::after, *:before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+body {
+font-size: 100%;
+list-style-type: none;
+}
+
+/* 
+reset.css é um arquivo que serve para zerar as margens e os paddings dos elementos HTML,
+para que possamos ter um controle maior sobre o layout da página.
+*/

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabela</title>
+  <style>
+    table,
+    th,
+    td {
+      border: 1px solid black;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      padding: 10px;
+    }
+    tfoot {
+      background-color: cyan    }
+  </style>
+</head>
+
+<body>
+  <h1>Tabelas</h1>
+  <table>
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Idade</th>
+        <th>Cidade</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Rômulo</td>
+        <td>30</td>
+        <td rowspan="3">São Paulo</td>
+      </tr>
+      <tr>
+        <td>Raphael</td>
+        <td>30</td>
+      </tr>
+      <tr>
+        <td>Breno</td>
+        <td>22</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="2">Total</td>
+        <td>3 pessoas</td>
+      </tr>
+  </table>
+</body>
+
+</html>

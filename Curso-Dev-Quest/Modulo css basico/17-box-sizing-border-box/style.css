@@ -1,0 +1,34 @@
+div {
+  width: 100px;
+  height: 100px;
+  padding: 10px;
+  border: 10px solid green;
+}
+
+.com-border-box {
+  background-color: aquamarine;
+  box-sizing: border-box;
+}
+.sem-border-box {
+  background-color: brown;
+}
+
+/* Como se calcula a largura total do elemento: 
+Largura + padding esquerda + padding direita + border esquerda + border direita =
+a largura total do elemento
+
+100 + 10 + 10 + 10 + 10 = 140px
+*/
+/* Com o box-sizing: border-box, a largura total do elemento é igual à largura definida,
+ou seja, 100px. 
+A largura total do elemento é calculada da seguinte forma:
+largura definida = largura total do elemento 100px = 100px 
+Sem o box-sizing: border-box, a largura total do elemento é maior que a largura definida,
+ou seja, 140px.*/
+/* A altura total do elemento é calculada da mesma forma, mas com a altura definida.
+Como se calcula a altura total do elemento: 
+altura + padding esquerda + padding direita + border esquerda + border direita =
+a largura total do elemento
+
+100 + 10 + 10 + 10 + 10 = 140px
+*/
